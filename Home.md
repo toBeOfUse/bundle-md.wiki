@@ -1,3 +1,3 @@
 Here goes nothing
 
-![amdisast](/images/amdisast.svg)
+![amdisast](images/amdisast.svg)
